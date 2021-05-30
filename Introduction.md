@@ -4,6 +4,8 @@ This is a proof of concept project to test the capabilities of python Flask and 
 
 Python 3 supports modern techniques like AI, machine learning, and data science. Is supported by a large Python developer's community. Getting support is easy. Its easier to learn Python language compared to earlier versions. Offers Powerful toolkit and libraries and it is mixable with other languages.
 
+In this project i used Python3 because its integration with flask, which allows to develop Rest APIs at a fast rate. 
+
 ### Why use Flask?
 
 Flask is a web framework. This means flask provides you with tools, libraries and technologies that allow you to build a web application. This web application can be some web pages, a blog, a wiki or go as big as a web-based calendar application or a commercial website.
@@ -17,3 +19,5 @@ Flask is a lightweight web application framework designed to get results fast an
 MongoDB is a document database built on a scale-out architecture that has become popular with developers of all kinds who are building scalable applications using agile methodologies.
 
 MongoDB was built for people who are building internet and business applications who need to evolve quickly and scale elegantly. If you are doing that, you should consider MongoDB.
+
+As a NoSQL database MongoDB uses documents instead of records, which makes a little bit harder to develop at the begginning, but it makes the backed more scalable if including new models or parameters. The purpose of this project is to make it bigger so this is why MongoDB is the choice.
