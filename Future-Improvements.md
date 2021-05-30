@@ -2,3 +2,4 @@ This project is in a early development stage, it has lots of features to be adde
 
 - Add sorting capabilities to the models
 - Better parameter inspection to check if they are valid ones
+- Add unit tests
