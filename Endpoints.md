@@ -34,7 +34,7 @@ Checks the user information provided and return a valid JWT token
     **Content:** `{"message": "could not verify"}`
 
 ## Brand Endpoints
-
+**Note:** All the brand endpoints, except for the list ones, are restricted to users with admin privilege
 ### Brand List
 
 Lists all the brands with a pagination filter
