@@ -213,3 +213,155 @@ Removes the documents of the given Brands.
 
   * **Code:** 400 BAD REQUEST <br />
     **Content:** `{"message": "Invalid payload"}`
+
+## Phone Endpoints
+
+### Phone List
+
+Lists all the phone records on the database with a pagination filter
+
+* **URL**
+
+  /api/phone
+
+* **Method**
+
+  `GET`
+
+* **URL Params**
+
+  `?page={int}&rows={int}`
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{"results": [{"id": "60b25c6b7bc3d45df498fc87", "name": ...}], "total": 13}`
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"message": "could not verify"}`
+
+### Phone Get
+
+Lists the phone info based on the given id
+
+* **URL**
+
+  /api/phone/<_id>
+
+* **Method**
+
+  `GET`
+
+* **URL Params**
+
+  `<_id>` Identifier of the phone
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{"results": {"id": "60b25c6b7bc3d45df498fc87", "name": "...}}`
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"message": "Invalid payload"}`
+
+### Phone Create
+
+Creates a new Phone record on the database.
+
+* **URL**
+
+  /api/phone
+
+* **Method**
+
+  `POST`
+
+* **URL Params**
+
+  None
+
+* **Data Params**
+
+  `{"brand":{"id":"60b25c6b7bc3d45df498fc85"},"name":"iPhone 6S","so":"iOS 10","water_proof":false,"h5g":false,"ram":2}`
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{"results": {"id": "60b385857bc3d4623417a14a", "name": ...}`
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"message": "Invalid payload"}`
+
+### Phone Update
+
+Updates the information of the phone
+
+* **URL**
+
+  /api/phone/<_id>
+
+* **Method**
+
+  `PUT`
+
+* **URL Params**
+
+  `<_id>` Identifier of the phone
+
+* **Data Params**
+
+  `{"brand":{"id":"60b25c6b7bc3d45df498fc85"},"name":"iPhone 6S","so":"iOS 10","water_proof":false,"h5g":false,"ram":2}`
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{"results": {"id": "60b385857bc3d4623417a14a", "name": ...}`
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"message": "Invalid payload"}`
+
+### Phone Deletion
+
+Deletes the phone entry from the database
+
+* **URL**
+
+  /api/phone/<_id>
+
+* **Method**
+
+  `DELETE`
+
+* **URL Params**
+
+  `<_id>` Identifier of the phone
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{"message": "Deleted successfully"}`
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{"message": "Invalid payload"}`
